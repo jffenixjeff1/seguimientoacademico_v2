@@ -1,0 +1,390 @@
+.local-sega-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 14px 0 16px 0;
+}
+
+.local-sega-filters > .d-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    flex: 1 1 auto;
+}
+
+.local-sega-filters .btn,
+.local-sega-filters input[type="submit"],
+.local-sega-filters button {
+    border-radius: 10px !important;
+    padding: 10px 16px !important;
+    font-weight: 600 !important;
+    box-shadow: none !important;
+}
+
+.local-sega-actions {
+    flex: 0 0 auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.local-sega-runbtn form,
+.local-sega-runbtn .singlebutton {
+    margin: 0 !important;
+}
+
+.local-sega-runbtn input[type="submit"],
+.local-sega-runbtn button,
+.local-sega-runbtn .btn {
+    min-height: 42px !important;
+    border-radius: 10px !important;
+    padding: 10px 16px !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+}
+
+.local-sega-wrap {
+    background: #fff !important;
+    border: 1px solid #dfe3e8 !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06) !important;
+    margin-top: 12px !important;
+}
+
+.local-sega-summary {
+    margin-bottom: 10px !important;
+    color: #6b7280 !important;
+    font-size: 13px !important;
+}
+
+.local-sega-pager {
+    margin: 10px 0 14px 0 !important;
+}
+
+table.local-sega-table {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    font-size: 13px !important;
+    background: #fff !important;
+}
+
+table.local-sega-table thead th {
+    background: #f8fafc !important;
+    color: #111827 !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+    border-bottom: 2px solid #e5e7eb !important;
+    border-top: 0 !important;
+    padding: 10px 8px !important;
+    white-space: normal !important;
+}
+
+table.local-sega-table tbody td {
+    padding: 10px 8px !important;
+    vertical-align: top !important;
+    border-top: 1px solid #eef2f7 !important;
+    background: #fff !important;
+}
+
+table.local-sega-table tbody tr:hover td {
+    background: #f9fbff !important;
+}
+
+table.local-sega-table td:nth-child(1),
+table.local-sega-table td:nth-child(2),
+table.local-sega-table td:nth-child(5),
+table.local-sega-table td:nth-child(6),
+table.local-sega-table td:nth-child(7),
+table.local-sega-table td:nth-child(8),
+table.local-sega-table td:nth-child(9),
+table.local-sega-table td:nth-child(10),
+table.local-sega-table td:nth-child(11),
+table.local-sega-table td:nth-child(12),
+table.local-sega-table td:nth-child(13),
+table.local-sega-table td:nth-child(14),
+table.local-sega-table td:nth-child(15),
+table.local-sega-table td:nth-child(16),
+table.local-sega-table td:nth-child(17),
+table.local-sega-table td:nth-child(18),
+table.local-sega-table td:nth-child(19) {
+    text-align: center !important;
+}
+
+table.local-sega-table td:nth-child(3) {
+    min-width: 260px !important;
+    font-weight: 500 !important;
+    color: #1f2937 !important;
+}
+
+table.local-sega-table td:nth-child(4) {
+    min-width: 180px !important;
+}
+
+table.local-sega-table .table-danger {
+    background: #fdeaea !important;
+    color: #a61b1b !important;
+    font-weight: 600 !important;
+}
+
+table.local-sega-table .table-warning {
+    background: #fff4d6 !important;
+    color: #8a5a00 !important;
+    font-weight: 600 !important;
+}
+
+table.local-sega-table .table-success {
+    background: #eaf7ee !important;
+    color: #1f6b3b !important;
+    font-weight: 600 !important;
+}
+
+table.local-sega-table .badge.bg-danger,
+table.local-sega-table .badge.bg-warning,
+table.local-sega-table .badge.bg-success,
+table.local-sega-table .badge {
+    border-radius: 999px !important;
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: .2px !important;
+    display: inline-block !important;
+    white-space: nowrap !important;
+    border: 1px solid transparent !important;
+}
+
+table.local-sega-table .badge.bg-danger {
+    background: #fdeaea !important;
+    color: #a61b1b !important;
+    border-color: #f4bcbc !important;
+}
+
+table.local-sega-table .badge.bg-warning {
+    background: #fff4d6 !important;
+    color: #8a5a00 !important;
+    border-color: #f1d38a !important;
+}
+
+table.local-sega-table .badge.bg-success {
+    background: #eaf7ee !important;
+    color: #1f6b3b !important;
+    border-color: #b8e0c4 !important;
+}
+
+table.local-sega-table tbody tr:hover td .badge.bg-danger {
+    background: #f9dede !important;
+}
+
+table.local-sega-table tbody tr:hover td .badge.bg-warning {
+    background: #fff0c7 !important;
+}
+
+table.local-sega-table tbody tr:hover td .badge.bg-success {
+    background: #dff1e6 !important;
+}
+
+.local-sega-empty {
+    text-align: center !important;
+    padding: 18px !important;
+    color: #6b7280 !important;
+}
+
+@media (max-width: 1200px) {
+    table.local-sega-table {
+        font-size: 12px !important;
+    }
+
+    table.local-sega-table td,
+    table.local-sega-table th {
+        padding: 8px 6px !important;
+    }
+}
+
+/* ===== Pestaña Información ===== */
+
+.local-sega-info-wrap {
+    padding: 6px 0 18px 0;
+}
+
+.local-sega-info-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #16324f;
+}
+
+.local-sega-info-banner {
+    background: linear-gradient(135deg, #fff7f7 0%, #f8e2e2 100%);
+    border: 1px solid #efc9c9;
+    border-left: 6px solid #c0392b;
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+}
+
+.local-sega-banner-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #8a2d21;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: .3px;
+}
+
+.local-sega-banner-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4a1e17;
+    margin-bottom: 4px;
+}
+
+.local-sega-banner-note {
+    font-size: 13px;
+    color: #6f4b45;
+}
+
+.local-sega-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.local-sega-info-card {
+    background: #fff;
+    border: 1px solid #dfe3e8;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+    min-height: 110px;
+}
+
+.local-sega-info-card-title {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.local-sega-info-card-value {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #16324f;
+}
+
+.local-sega-info-card.is-red {
+    border-left: 6px solid #d93025;
+}
+
+.local-sega-info-card.is-yellow {
+    border-left: 6px solid #f4b400;
+}
+
+.local-sega-info-card.is-green {
+    border-left: 6px solid #188038;
+}
+
+.local-sega-info-card.is-red-soft {
+    background: #fff6f5;
+}
+
+.local-sega-info-card.is-green-soft {
+    background: #f4fbf6;
+}
+
+.local-sega-section-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 16px;
+}
+
+.local-sega-section-card {
+    background: #fff;
+    border: 1px solid #dfe3e8;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+}
+
+.local-sega-section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #16324f;
+    margin-bottom: 12px;
+}
+
+.local-sega-legend-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.local-sega-pill {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    min-width: 120px;
+    text-align: center;
+}
+
+.local-sega-pill-red {
+    background: #ef3b2d;
+    color: #fff;
+}
+
+.local-sega-pill-yellow {
+    background: #f6c453;
+    color: #2f2a19;
+}
+
+.local-sega-pill-green {
+    background: #3fa34d;
+    color: #fff;
+}
+
+.local-sega-pill-text {
+    color: #334155;
+    font-size: 14px;
+}
+
+.local-sega-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.local-sega-list li {
+    margin-bottom: 8px;
+    color: #334155;
+    line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+    .local-sega-info-title {
+        font-size: 1.6rem;
+    }
+
+    .local-sega-banner-value {
+        font-size: 17px;
+    }
+
+    .local-sega-info-card-value {
+        font-size: 24px;
+    }
+
+    .local-sega-section-grid {
+        grid-template-columns: 1fr;
+    }
+}

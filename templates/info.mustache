@@ -1,0 +1,65 @@
+<div class="container-fluid px-0">
+    <h2 class="mb-4 font-weight-bold">{{title}}</h2>
+
+    <div class="alert alert-light border shadow-sm mb-4" style="border-left: 6px solid #0d6efd !important; background: #f8fbff;">
+        <div class="small text-uppercase font-weight-bold text-primary mb-1">{{lastupdatetitle}}</div>
+        <div class="h5 mb-1">{{lastupdatetext}}</div>
+        <div class="text-muted small">{{lastupdatedesc}}</div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow-sm h-100 border-0">
+                <div class="card-body">
+                    <h4 class="mb-3 font-weight-bold">{{legendtitle}}</h4>
+
+                    {{#alerts}}
+                    <div class="{{spacing}}">
+                        <span class="badge badge-{{badgeclass}} mr-2">{{label}}</span>
+                        {{description}}
+                    </div>
+                    {{/alerts}}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow-sm h-100 border-0">
+                <div class="card-body">
+                    <h4 class="mb-3 font-weight-bold">{{tabletitle}}</h4>
+                    <ul class="mb-0">
+                        {{#tableitems}}
+                        <li>{{text}}</li>
+                        {{/tableitems}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow-sm h-100 border-0">
+                <div class="card-body">
+                    <h4 class="mb-3 font-weight-bold">{{interprettitle}}</h4>
+                    <ul class="mb-0">
+                        {{#interpretitems}}
+                        <li>{{text}}</li>
+                        {{/interpretitems}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow-sm h-100 border-0">
+                <div class="card-body">
+                    <h4 class="mb-3 font-weight-bold">{{recommendtitle}}</h4>
+                    <ul class="mb-0">
+                        {{#recommenditems}}
+                        <li>{{text}}</li>
+                        {{/recommenditems}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

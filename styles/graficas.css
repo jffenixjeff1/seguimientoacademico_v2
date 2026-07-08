@@ -1,0 +1,74 @@
+.local-sega-chart-title,
+.local-sega-chart-subtitle {
+    color: #1f2937;
+    font-weight: 700;
+}
+
+.local-sega-chart-card {
+    border: 1px solid #dfe3e8 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .05) !important;
+    overflow: hidden;
+}
+
+.local-sega-chart-card .card-header {
+    background: #f8fafc !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    font-weight: 700;
+    color: #111827;
+}
+
+.local-sega-chart-card .card-body {
+    background: #fff;
+}
+
+.local-sega-chart-tabs .nav-link {
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+}
+
+.local-sega-chart-tabs .nav-link.active {
+    background: #f8fafc;
+    border-color: #dfe3e8 #dfe3e8 #f8fafc;
+}
+
+.local-sega-chart-card table {
+    font-size: 13px;
+}
+
+.local-sega-chart-card table th {
+    background: #f8fafc;
+    color: #111827;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.local-sega-chart-card table td,
+.local-sega-chart-card table th {
+    vertical-align: middle;
+}
+
+.local-sega-chart-card .badge {
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.local-sega-chart-card .badge.bg-danger {
+    background: #fdeaea !important;
+    color: #a61b1b !important;
+    border: 1px solid #f4bcbc;
+}
+
+.local-sega-chart-card .badge.bg-warning {
+    background: #fff4d6 !important;
+    color: #8a5a00 !important;
+    border: 1px solid #f1d38a;
+}
+
+.local-sega-chart-card .badge.bg-success {
+    background: #eaf7ee !important;
+    color: #1f6b3b !important;
+    border: 1px solid #b8e0c4;
+}

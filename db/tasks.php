@@ -1,0 +1,55 @@
+<?php
+defined('MOODLE_INTERNAL') || die();
+
+$tasks = [
+    [
+        'classname' => '\local_seguimientoacademico_v2\task\build_snapshot_task',
+        'blocking'  => 0,
+        'minute'    => '0',
+        'hour'      => '2',
+        'day'       => '*',
+        'month'     => '*',
+        'dayofweek' => '1',
+        'disabled'  => 0,
+    ],
+    [
+        'classname' => '\local_seguimientoacademico_v2\task\sync_report_access_task',
+        'blocking'  => 0,
+        'minute'    => '30',
+        'hour'      => '2',
+        'day'       => '*',
+        'month'     => '*',
+        'dayofweek' => '1',
+        'disabled'  => 0,
+    ],
+    [
+        'classname' => '\local_seguimientoacademico_v2\task\autosuspend_ment_students_task',
+        'blocking'  => 0,
+        'minute'    => '0',
+        'hour'      => '3',
+        'day'       => '*',
+        'month'     => '*',
+        'dayofweek' => '1',
+        'disabled'  => 1,
+    ],
+    [
+        'classname' => '\local_seguimientoacademico_v2\task\build_teacher_tracking_task',
+        'blocking'  => 0,
+        'minute'    => '0',
+        'hour'      => '7',
+        'day'       => '*',
+        'month'     => '*',
+        'dayofweek' => '1',
+        'disabled'  => 1,
+    ],
+    [
+        'classname' => '\local_seguimientoacademico_v2\task\send_teacher_tracking_csv_task',
+        'blocking'  => 0,
+        'minute'    => '0',
+        'hour'      => '8',
+        'day'       => '*',
+        'month'     => '*',
+        'dayofweek' => '1',
+        'disabled'  => 1,
+    ],
+];
